@@ -1,120 +1,60 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
 import './App.css'
+import logo from './assets/logo_header.png'
+import mygatun from './assets/mygatun.png'
+
+// icon
+import { FiSend, FiArrowRight } from 'react-icons/fi'
 
 function App() {
-  const [count, setCount] = useState(0)
 
   return (
     <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
-          </p>
-        </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
+      <header>
+        <section className='header'>
+          <div className="cercel-in">
+            <div className="cercel-out">
 
-      <div className="ticks"></div>
-
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      <div className="ticks"></div>
-      <section id="spacer"></section>
+              {/* imegas and text header */}
+              <div className="logo-text">
+                <div className="logo">
+                  <img src={logo} alt="my-logo-imeges" />
+                </div>
+                <div className="text-header">
+                  <h3>Gidsadar Kaetikaew</h3>
+                  <span>MynickName: DUMP</span>
+                </div>
+              </div>
+              {/* text-message */}
+              <section className='head-main'>
+                <div className="text-main">
+                  <div className="hello">
+                    <div className="dos"></div>
+                    <h1>Hello, I'm</h1>
+                  </div>
+                  <div className="head-message">
+                    <h1>Gidsadar <span className="typing-name">Kaetikaew</span></h1>
+                  </div>
+                  <div className="center-message">
+                    Computer Science Student & <br/> Aspiring <span>Software Engineer</span>
+                  </div>
+                  <div className="message-bottom">
+                    Passionate about building practical software solutions <br/> and exploring modern technologies to create a better future.
+                  </div>
+                  <button>
+                    <FiSend aria-hidden="true" />
+                    <span>View My Projects</span>
+                    <FiArrowRight aria-hidden="true" />
+                  </button>
+                </div>
+                <div className="img-main">
+                  <div className="shadow"></div>
+                  <img src={mygatun} alt="mygatun" />
+                </div>
+              </section>
+            </div>
+          </div>
+        </section>
+      </header>
     </>
   )
 }
