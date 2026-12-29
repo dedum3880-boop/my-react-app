@@ -1,4 +1,4 @@
-import './App.css'
+import './All.css'
 import logo from './assets/logo_header.png'
 import mygatun from './assets/mygatun.png'
 
@@ -40,7 +40,7 @@ function App() {
                   <div className="message-bottom">
                     Passionate about building practical software solutions <br/> and exploring modern technologies to create a better future.
                   </div>
-                  <button>
+                  <button type="button" onClick={() => document.getElementById('about')?.scrollIntoView({ behavior: 'smooth' })}>
                     <FiSend aria-hidden="true" />
                     <span>View My Projects</span>
                     <FiArrowRight aria-hidden="true" />

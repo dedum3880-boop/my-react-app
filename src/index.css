@@ -3,3 +3,76 @@
   padding: 0;
   box-sizing: border-box;
 }
+
+.img-background {
+  min-height: 520px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+.lanyard {
+  width: 320px;
+  height: 440px;
+  display: grid;
+  place-items: center;
+  perspective: 1000px;
+}
+
+.lanyard-card {
+  position: relative;
+  width: 220px;
+  height: 330px;
+  display: flex;
+  justify-content: center;
+  perspective: 1000px;
+}
+
+.lanyard-strap {
+  position: absolute;
+  width: 72px;
+  height: 210px;
+  top: -190px;
+  border-radius: 36px;
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+.lanyard-id-card {
+  position: absolute;
+  bottom: 0;
+  width: 220px;
+  height: 300px;
+  border: 8px solid #e9edf5;
+  border-radius: 18px;
+  background: #e9edf5;
+  box-shadow: 0 28px 60px rgba(0, 0, 0, 0.45);
+  transform-style: preserve-3d;
+  transition: transform 120ms ease-out;
+}
+
+.lanyard-card-face {
+  position: absolute;
+  inset: 0;
+  border-radius: 10px;
+  background: linear-gradient(145deg, #3866fd, #11183f);
+  background-size: cover;
+  background-position: center;
+  backface-visibility: hidden;
+}
+
+.lanyard-card-back {
+  opacity: 0.25;
+  transform: rotateY(180deg);
+}
+
+@media (max-width: 600px) {
+  .img-background {
+    min-height: 460px;
+  }
+
+  .lanyard {
+    transform: scale(0.82);
+  }
+}

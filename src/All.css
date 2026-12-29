@@ -335,3 +335,104 @@ header .header .cercel-in .cercel-out .head-main .img-main img {
         transition: none;
     }
 }
+
+
+/*============================================= About =================================================*/
+
+.img-background {
+    background-image: url('./assets/about-me.jpeg');
+    display: flex;
+    height: 550px;
+}
+
+.img-background .lanyard {
+    z-index: 1;
+}
+
+.img-background .text-about-me .cranal {
+    background-color: #fff;
+    color: #002ae6;
+    border-radius: 20px;
+    width: 8rem;
+    height: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    font-weight: bold;
+    font-family: 'Lexend Deca', sans-serif;
+    box-shadow: 0 2px 5px #025de6;
+    margin-bottom: 1rem;
+}
+
+.img-background .text-about-me .text-head {
+    display: flex;
+    gap: 10px;
+    font-family: 'Lexend Deca', sans-serif;
+    margin-bottom: 1rem;
+}
+
+.img-background .text-about-me .text {
+    width: 45rem;
+    padding: 0 7rem 0 0 ;
+    font-family: 'Lexend Deca', sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+    color: #313772;
+}
+
+@media (max-width: 900px) {
+    .img-background {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        padding: 36px 24px 48px;
+    }
+
+    .img-background > .lanyard {
+        width: min(380px, 90vw);
+        height: 430px;
+    }
+
+    .img-background .text-about-me {
+        width: min(680px, 100%);
+        text-align: left;
+    }
+
+    .img-background .text-about-me .text {
+        padding: 18px 20px;
+    }
+}
+
+@media (max-width: 520px) {
+    .img-background {
+        padding: 24px 14px 40px;
+    }
+
+    .img-background > .lanyard {
+        width: 280px;
+        height: 390px;
+    }
+
+    .img-background .text-about-me .cranal {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .img-background .text-about-me .text-head {
+        justify-content: center;
+    }
+
+    .img-background .text-about-me .text {
+        padding: 16px;
+        font-size: 13px;
+        line-height: 1.65;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .img-background .text-about-me,
+    .img-background > .lanyard {
+        transition: none;
+        animation: none;
+    }
+}
